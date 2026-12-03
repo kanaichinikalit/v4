@@ -1,0 +1,22 @@
+{
+  "tablet_on": {
+    "sounds": [
+      "szcatalog:tablet_on"
+    ]
+  },
+  "tablet_off": {
+    "sounds": [
+      "szcatalog:tablet_off"
+    ]
+  },
+  "tablet_click": {
+    "sounds": [
+      "szcatalog:tablet_click"
+    ]
+  },
+  "anomaly_alert": {
+    "sounds": [
+      "szcatalog:anomaly_alert"
+    ]
+  }
+}

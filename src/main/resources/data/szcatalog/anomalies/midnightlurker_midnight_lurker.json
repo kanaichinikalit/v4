@@ -1,0 +1,26 @@
+{
+  "mod": "midnightlurker",
+  "entity": "midnightlurker:midnight_lurkertpose",
+  "aliases": [
+    "midnightlurker:midnight_lurker_stalking",
+    "midnightlurker:midnight_lurker_aggressive",
+    "midnightlurker:midnight_lurker_watcher",
+    "midnightlurker:midnight_lurker_stare",
+    "midnightlurker:midnight_lurker_creep",
+    "midnightlurker:midnight_lurker_backturned",
+    "midnightlurker:midnight_lurker_runaway",
+    "midnightlurker:midnight_lurker_runtrue",
+    "midnightlurker:midnight_lurker_unprovoked",
+    "midnightlurker:midnight_lurker_seen_angressive",
+    "midnightlurker:midnight_lurker_faker",
+    "midnightlurker:midnight_lurker_faker_aggro",
+    "midnightlurker:midnight_lurker_faker_watcher",
+    "midnightlurker:midnight_lurker_shadow",
+    "midnightlurker:midnight_lurker_shadow_eyes",
+    "midnightlurker:midnight_lurker_hider",
+    "midnightlurker:midnightlurker_ne",
+    "midnightlurker:midnight_phantom_head"
+  ],
+  "classification": "GEVURAH",
+  "reveal_classification_at": 2
+}

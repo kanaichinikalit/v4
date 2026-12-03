@@ -1,0 +1,28 @@
+modLoader="javafml"
+loaderVersion="[43,)"
+license="All rights reserved"
+
+[[mods]]
+modId="szcatalog"
+version="${file.jarVersion}"
+displayName="SZC - Catálogo de Anomalias"
+authors="Sector Zero Corp"
+description='''
+Catálogo de anomalias da Sector Zero Corp.
+O jogador recebe o livro ao entrar no mundo pela primeira vez. Ver uma anomalia libera a
+descrição (estágio 1); matá-la libera o nome e a foto (estágio 2).
+'''
+
+[[dependencies.szcatalog]]
+    modId="forge"
+    mandatory=true
+    versionRange="[43,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.szcatalog]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.19.2,1.20)"
+    ordering="NONE"
+    side="BOTH"

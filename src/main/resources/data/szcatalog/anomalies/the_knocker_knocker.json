@@ -1,0 +1,12 @@
+{
+  "mod": "the_knocker",
+  "entity": "the_knocker:knocker",
+  "aliases": [
+    "the_knocker:knockerstalk",
+    "the_knocker:knockerstalklooked",
+    "the_knocker:knockerswim",
+    "the_knocker:knockerdeadanimal"
+  ],
+  "classification": "YESOD",
+  "reveal_classification_at": 2
+}
